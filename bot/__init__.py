@@ -1,0 +1,1 @@
+"""Tingla Bot clone package."""
